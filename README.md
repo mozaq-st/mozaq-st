@@ -1,16 +1,13 @@
-## Hi there 👋
+# Moji
 
-<!--
-**mozaq-st/mozaq-st** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for design, CAD automation, and local AI.
 
-Here are some ideas to get you started:
+### Currently exploring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Geometry, drafting, and creative workflows
+- Local models and agent tooling
+- Small utilities that make everyday work easier
+
+Mostly experimenting, learning, and sharing things when they’re ready.
+
+*Less noise, more useful code.*
